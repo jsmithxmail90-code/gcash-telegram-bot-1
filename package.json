@@ -1,0 +1,13 @@
+{
+  "name": "gcash-telegram-bot",
+  "version": "1.0.0",
+  "description": "GCash Telegram Bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.63.0",
+    "dotenv": "^16.3.1"
+  }
+}
